@@ -1,7 +1,4 @@
 
-/* =====================================
-   GENERAL SETTINGS
-===================================== */
 
 * {
     margin: 0;
@@ -31,9 +28,7 @@ body {
     box-shadow: 0 5px 20px #e8d9d9;
 }
 
-/* =====================================
-   TOP LABEL
-===================================== */
+
 
 .top-label {
     display: inline-block;
@@ -47,9 +42,7 @@ body {
     font-weight: bold;
 }
 
-/* =====================================
-   HEADER
-===================================== */
+
 
 .header {
     background-color: #b6dda0;
@@ -106,9 +99,7 @@ body {
     font-size: 45px;
 }
 
-/* =====================================
-   NAVIGATION
-===================================== */
+
 
 .navigation {
     display: flex;
@@ -137,9 +128,7 @@ body {
     color: white;
 }
 
-/* =====================================
-   CONTENT
-===================================== */
+
 
 .content {
     display: flex;
@@ -189,9 +178,7 @@ body {
     margin-bottom: 20px;
 }
 
-/* =====================================
-   CARDS
-===================================== */
+
 
 .verification-box,
 .info-card,
@@ -256,9 +243,7 @@ body {
     line-height: 1.7;
 }
 
-/* =====================================
-   LABELS AND INPUTS
-===================================== */
+
 
 .verification-box label,
 .card label {
@@ -292,9 +277,6 @@ input::placeholder {
     color: #c7a9b7;
 }
 
-/* =====================================
-   BUTTONS
-===================================== */
 
 button {
     width: 100%;
@@ -316,9 +298,7 @@ button:hover {
     transform: translateY(-2px);
 }
 
-/* =====================================
-   RESULTS
-===================================== */
+
 
 #result,
 #sku_output,
@@ -357,9 +337,7 @@ button:hover {
     color: #89ad70;
 }
 
-/* =====================================
-   HOME PAGE LINKS
-===================================== */
+
 
 .home-card {
     display: block;
@@ -384,9 +362,6 @@ button:hover {
     margin-bottom: 8px;
 }
 
-/* =====================================
-   DECORATIONS
-===================================== */
 
 .bottom-decoration {
     text-align: center;
@@ -412,10 +387,6 @@ button:hover {
     font-weight: bold;
 }
 
-/* =====================================
-   FOOTER
-===================================== */
-
 footer {
     background: #b3d69d;
     border-top: 3px solid #8eb878;
@@ -426,9 +397,6 @@ footer {
     font-weight: bold;
 }
 
-/* =====================================
-   MOBILE RESPONSIVE
-===================================== */
 
 @media (max-width: 650px) {
 
